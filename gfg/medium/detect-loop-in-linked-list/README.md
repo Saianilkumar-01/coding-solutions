@@ -32,9 +32,9 @@ Explanation: There exists a loop as last node is connected back to the first nod
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.17 s  
+**Runtime:** 0.2 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-19T18:27:48.372Z  
+**Submitted:** 2026-12-19T18:29:52.784Z  
 
 ```py
 ''' Linked List Node Structure
@@ -48,18 +48,16 @@ class Solution:
     def detectLoop(self, head):
         # code here
         
-        temp = head
-        stack = set()
+        slow = head
+        fast = head
         
-        while temp != None:
+        while fast and fast.next:
+            slow =slow.next
+            fast = fast.next.next
             
-            if temp not in stack:
-                stack.add(temp)
-            else:
+            if slow == fast:
                 return True
-            
-            temp = temp.next
-            
+                
         return False
 ```
 
