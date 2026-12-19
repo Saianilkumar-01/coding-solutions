@@ -9,16 +9,14 @@ class Solution:
     def detectLoop(self, head):
         # code here
         
-        temp = head
-        stack = set()
+        slow = head
+        fast = head
         
-        while temp != None:
+        while fast and fast.next:
+            slow =slow.next
+            fast = fast.next.next
             
-            if temp not in stack:
-                stack.add(temp)
-            else:
+            if slow == fast:
                 return True
-            
-            temp = temp.next
-            
+                
         return False
