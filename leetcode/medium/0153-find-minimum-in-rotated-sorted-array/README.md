@@ -62,9 +62,9 @@ Explanation: The original array was [11,13,15,17] and it was rotated 4 times.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19 MB  
-**Submitted:** 2026-12-29T05:33:25.366Z  
+**Runtime:** 1 ms (beats 9.27%)  
+**Memory:** 19.3 MB (beats 31.61%)  
+**Submitted:** 2026-12-29T05:33:30.410Z  
 
 ```py
 class Solution:
@@ -74,14 +74,14 @@ class Solution:
         high = len(nums) - 1
         
 
-        while low <= high:
+        while low < high:
 
             mid = ( low + high) // 2
 
             if nums[mid] > nums[high]:
                 low = mid + 1
             else:
-                high = mid - 1
+                high = mid 
 
         return nums[low]
 ```
