@@ -5,7 +5,7 @@ class Solution:
         high = len(nums) - 1
         
 
-        while low < high:
+        while low <= high:
 
             mid = ( low + high) // 2
 
