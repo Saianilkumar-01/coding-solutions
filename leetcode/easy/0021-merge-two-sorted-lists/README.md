@@ -48,8 +48,8 @@ Output: [0]
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 19.2 MB (beats 64.55%)  
-**Submitted:** 2026-12-20T17:49:20.452Z  
+**Memory:** 19.3 MB (beats 31.82%)  
+**Submitted:** 2026-12-29T05:53:25.773Z  
 
 ```py
 # Definition for singly-linked list.
