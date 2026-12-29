@@ -5,13 +5,13 @@ class Solution:
         high = len(nums) - 1
         
 
-        while low <= high:
+        while low < high:
 
             mid = ( low + high) // 2
 
             if nums[mid] > nums[high]:
                 low = mid + 1
             else:
-                high = mid - 1
+                high = mid 
 
         return nums[low]
