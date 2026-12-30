@@ -40,9 +40,9 @@ Output: 10
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 18.9 MB  
-**Submitted:** 2026-12-30T11:30:17.578Z  
+**Runtime:** 1 ms (beats 20.12%)  
+**Memory:** 27 MB (beats 55.94%)  
+**Submitted:** 2026-12-30T11:30:22.389Z  
 
 ```py
 class Solution:
@@ -51,14 +51,14 @@ class Solution:
         left = 0
         right = len(nums) - 1
 
-        while left <= right:
+        while left < right:
 
             m = (left + right) // 2
 
-            if (m % 2 == 1 and nums[m] == nums[m-1]) or (m % 2 == 0 and nums[m] == nums[m+1]):
+            if (m % 2 == 1 and nums[m-1] == nums[m]) or (m % 2 == 0 and nums[m] == nums[m+1]):
                 left = m + 1
             else:
-                right = m - 1
+                right = m
         return nums[left]
 ```
 
