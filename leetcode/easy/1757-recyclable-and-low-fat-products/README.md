@@ -57,9 +57,9 @@ Explanation: Only products 1 and 3 are both low fat and recyclable.
 ## Solution
 
 **Language:** SQL  
-**Runtime:** 515 ms (beats 53.65%)  
+**Runtime:** 540 ms (beats 43.11%)  
 **Memory:** 0B (beats 100.00%)  
-**Submitted:** 2026-12-28T11:13:05.582Z  
+**Submitted:** 2026-12-30T11:48:40.655Z  
 
 ```sql
 # Write your MySQL query statement below
